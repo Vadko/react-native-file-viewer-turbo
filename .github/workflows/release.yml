@@ -42,7 +42,7 @@ jobs:
 
       - name: Create Tag
         id: create_tag
-        uses: jaywcjlove/create-tag-action@4b8582e914640edc3602f7d9907f3821bf84bdc7 # v2.3.0
+        uses: jaywcjlove/create-tag-action@625ad030a498567dc36989757c37d70e26d51085 # v2.3.2
         if: env.previous_tag
         with:
           package-path: ./package.json
@@ -56,7 +56,7 @@ jobs:
           filter: (^[\s]+?[R|r]elease)|(^[R|r]elease)
 
       - name: Create Release
-        uses: jaywcjlove/create-tag-action@4b8582e914640edc3602f7d9907f3821bf84bdc7 # v2.3.0
+        uses: jaywcjlove/create-tag-action@625ad030a498567dc36989757c37d70e26d51085 # v2.3.2
         id: release
         if: steps.create_tag.outputs.successful == 'true'
         with:
